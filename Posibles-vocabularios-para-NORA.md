@@ -4,6 +4,7 @@ Posibles vocabularios para modelar las entidades de [NORA](https://www.eustat.eu
 * [WGS84 Geo Positioning (geo)](https://lov.linkeddata.es/dataset/lov/vocabs/geo).
 * [Linked Geo Data Ontology](https://lov.linkeddata.es/dataset/lov/vocabs/lgdo).
 * [GeoNames Ontology](https://www.geonames.org/ontology/documentation.html).
+* [GeoSPARQL](http://www.opengis.net/ont/geosparql).
 * [Schema](https://schema.org/).
 * [DBPedia](https://dbpedia.org/ontology/).
 
