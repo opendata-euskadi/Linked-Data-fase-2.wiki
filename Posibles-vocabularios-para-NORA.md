@@ -1,5 +1,5 @@
 Posibles vocabularios para modelar las entidades de [NORA](https://www.eustat.eus/productosServicios/idioma_c/kale_formu.html):
 * [Vocabulario para la representación de datos de un callejero](http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero/index-en.html)
 * [Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España](http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html). Parece que no está el concepto de Territorio Histórico para Bizkaia, Araba y Gipuzkoa, igual hay que crearlo?
-*[WGS84 Geo Positioning (geo)](https://lov.linkeddata.es/dataset/lov/vocabs/geo)
-*[Linked Geo Data Ontology](https://lov.linkeddata.es/dataset/lov/vocabs/lgdo)
+* [WGS84 Geo Positioning (geo)](https://lov.linkeddata.es/dataset/lov/vocabs/geo)
+* [Linked Geo Data Ontology](https://lov.linkeddata.es/dataset/lov/vocabs/lgdo)
