@@ -5,3 +5,7 @@
 * NORA
 * Directorio
 * Udalmap, ELI, DCATs Open Data Euskadi, Euskera, ...
+
+# Politica de URIs
+
+[LOD Euskadi](https://opendata.euskadi.eus/lod/-/linked-open-data/)
