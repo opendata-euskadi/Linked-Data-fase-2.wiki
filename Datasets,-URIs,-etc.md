@@ -9,3 +9,7 @@
 # Politica de URIs
 
 [LOD Euskadi](https://opendata.euskadi.eus/lod/-/linked-open-data/).
+
+# SPARQL endpoints para enlazar
+
+[SPARQLES Availability](https://sparqles.ai.wu.ac.at/availability)
