@@ -2,7 +2,7 @@
 
 (Ver hitos)
 
-* NORA: https://www.eustat.eus/productosServicios/idioma_c/kale_formu.html
+* [NORA](https://www.eustat.eus/productosServicios/idioma_c/kale_formu.html)
 * Directorio
 * Udalmap, ELI, DCATs Open Data Euskadi, Euskera, ...
 
