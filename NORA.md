@@ -1,3 +1,6 @@
+
+# Posibles vocabularios
+
 Posibles vocabularios para modelar las entidades de NORA:
 * [Vocabulario para la representación de datos de un callejero](http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero/index-en.html).
 * [Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España](http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html). 
@@ -9,5 +12,12 @@ Posibles vocabularios para modelar las entidades de NORA:
 * [DBPedia](https://dbpedia.org/ontology/).
 
 Parece que no existe el concepto de Territorio Histórico, igual hay que crearlo?
+
+# Enlaces
+
+* Enlace principal a [DBpedia](http://dbpedia.org/sparql) mediante nombre, a partir de ahi a DBpedia en otros idiomas, etc
+* [Wikidata](https://query.wikidata.org/)
+
+
 
 
