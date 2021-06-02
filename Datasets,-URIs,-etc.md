@@ -12,4 +12,4 @@
 
 # SPARQL endpoints para enlazar
 
-[SPARQLES Availability](https://sparqles.ai.wu.ac.at/availability)
+[SPARQLES Availability](https://sparqles.ai.wu.ac.at/availability).
