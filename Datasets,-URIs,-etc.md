@@ -1,6 +1,6 @@
 # Datasets a convertir a Linked Data
 
-(Ver hitos)
+([Ver hitos](https://github.com/opendata-euskadi/Linked-Data-fase-2/milestones))
 
 * [NORA](https://www.eustat.eus/productosServicios/idioma_c/kale_formu.html)
 * Directorio
