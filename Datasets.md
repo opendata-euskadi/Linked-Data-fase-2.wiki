@@ -33,3 +33,5 @@ Cada dataset tiene una ficha (`DATASET.md`) en la carpeta correspondiente, con u
     * Identifier: identificador en inglés (Normalmente viene del Dataset de origén).
 * Ontologías: ontologías usadas.
 * Consultas SPARQL: lista de consultas SPARQL comentadas.
+
+La información incompleta se pone en **negrita**.
