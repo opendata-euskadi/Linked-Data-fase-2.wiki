@@ -31,4 +31,5 @@ Cada dataset tiene una ficha (`DATASET.md`) en la carpeta correspondiente, con u
     * [Domain](https://github.com/opendata-euskadi/SKOS-taxonomies/tree/master/sectores-dominio), en inglés.
     * ClassName, en inglés.
     * Identifier: identificador en inglés (Normalmente viene del Dataset de origén).
+* Ontologías: ontologías usadas.
 * Consultas SPARQL: lista de consultas SPARQL comentadas.
