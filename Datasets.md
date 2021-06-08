@@ -22,6 +22,7 @@ Cada dataset tiene una ficha (`DATASET.md`) en la carpeta correspondiente, con u
   * Nombre: nombre del dataset
   * URI Named Graph: URI del Named Graph, basada en la [especificación Open Data Euskadi](https://opendata.euskadi.eus/lod/-/linked-open-data/).
   * URI Named Graph links: URI del Named Graph que contiene los enlaces a datasets externos (Normalmente owl:sameAs).
+  * URI Named Graph ontologias: URI del Named Graph que contiene las ontologias del dataset. Normalmente ni siquiera existirá, salvo por ejemplo necesidad de activar la inferencia.
   * Origen: URL del origen de los datos.
   * DCAT:
     * Para Datasets que vengan de Open Data Euskadi, señalar la URL del archivo DCAT y los triples que hay que cambiar para añadir la URI del Named Graph.
