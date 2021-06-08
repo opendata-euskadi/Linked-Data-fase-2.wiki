@@ -1,10 +1,18 @@
 
 # Vocabularios
 
-Vocabularios para modelar las entidades de NORA (Los marcados con !!! hay que cargarlos/activarlos en GraphDB):
-* (!!!) [Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España](http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html). **Hay que activar la inferencia para esadm:pais subPropertyOf geoSparql:sfWithin** (Funcionara bien con el plugin GeoSPARQL?)
-* (!!!) [GeoSPARQL](http://www.opengis.net/ont/geosparql). **Activar [GeoSPARQL plugin](https://graphdb.ontotext.com/documentation/standard/geosparql-support.html)**
+Vocabularios para modelar las entidades de NORA. 
+
+Vocabularios a cargar o activar en GraphDB: 
+* [Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España](http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html). 
+  * **Hay que activar la inferencia para esadm:pais subPropertyOf geoSparql:sfWithin** (Funcionara bien con el plugin GeoSPARQL?)
+  * Al subir el vocabulario, añadir labels en euskera
+* [GeoSPARQL](http://www.opengis.net/ont/geosparql). 
+  * **Activar [GeoSPARQL plugin](https://graphdb.ontotext.com/documentation/standard/geosparql-support.html)**
 * [Vocabulario para la representación de datos de un callejero](http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero/index-en.html).
+  * Al subir el vocabulario, añadir labels en euskera
+
+Otros vocabularios: 
 * [WGS84 Geo Positioning (geo)](https://lov.linkeddata.es/dataset/lov/vocabs/geo).
 * [Linked Geo Data Ontology](https://lov.linkeddata.es/dataset/lov/vocabs/lgdo).
 * [GeoNames Ontology](https://www.geonames.org/ontology/documentation.html).
