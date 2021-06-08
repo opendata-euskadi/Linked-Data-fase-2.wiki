@@ -8,6 +8,7 @@
   * **Activar [GeoSPARQL plugin](https://graphdb.ontotext.com/documentation/standard/geosparql-support.html)**
 * [Vocabulario para la representación de datos de un callejero](http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero/index-en.html).
 * [Ontología para la representación de Objetos Geográficos](https://datos.ign.es/def/geo_core/index-es.html).
+* NORA: una pequeña ontologia con algunas propiedades y clases nuevas, que importa a todas la anteriores.
 
 ## Otros vocabularios 
 * [WGS84 Geo Positioning (geo)](https://lov.linkeddata.es/dataset/lov/vocabs/geo).
