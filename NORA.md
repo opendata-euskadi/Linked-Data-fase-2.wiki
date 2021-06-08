@@ -3,7 +3,7 @@
 
 ## Vocabularios a cargar o activar en GraphDB
 * [Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España](http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html). 
-  * **Hay que activar la inferencia para esadm:pais subPropertyOf geoSparql:sfWithin** (Funcionara bien con el plugin GeoSPARQL?)
+  * **Hay que activar la inferencia para esadm:pais subPropertyOf geoSparql:sfWithin** (Funcionara bien con el plugin GeoSPARQL?). Con OWL-Horst deberia ir bien.
 * [GeoSPARQL](http://www.opengis.net/ont/geosparql). 
   * **Activar [GeoSPARQL plugin](https://graphdb.ontotext.com/documentation/standard/geosparql-support.html)**
 * [Vocabulario para la representación de datos de un callejero](http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero/index-en.html).
