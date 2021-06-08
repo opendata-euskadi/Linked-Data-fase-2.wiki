@@ -20,7 +20,7 @@ Otros vocabularios:
 * [Schema](https://schema.org/).
 * [DBPedia](https://dbpedia.org/ontology/).
 
-Parece que no existe el concepto de Territorio Histórico, igual hay que crearlo?
+Parece que no existe el concepto de Territorio Histórico, igual hay que crearlo? wikiData si que lo tiene asi que no hace falta
 
 # Enlaces
 
