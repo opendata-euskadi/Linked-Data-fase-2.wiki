@@ -6,11 +6,10 @@ Vocabularios para modelar las entidades de NORA.
 Vocabularios a cargar o activar en GraphDB: 
 * [Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España](http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html). 
   * **Hay que activar la inferencia para esadm:pais subPropertyOf geoSparql:sfWithin** (Funcionara bien con el plugin GeoSPARQL?)
-  * Al subir el vocabulario, añadir labels en euskera
 * [GeoSPARQL](http://www.opengis.net/ont/geosparql). 
   * **Activar [GeoSPARQL plugin](https://graphdb.ontotext.com/documentation/standard/geosparql-support.html)**
 * [Vocabulario para la representación de datos de un callejero](http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero/index-en.html).
-  * Al subir el vocabulario, añadir labels en euskera
+* [Ontología para la representación de Objetos Geográficos](https://datos.ign.es/def/geo_core/index-es.html)
 
 Otros vocabularios: 
 * [WGS84 Geo Positioning (geo)](https://lov.linkeddata.es/dataset/lov/vocabs/geo).
