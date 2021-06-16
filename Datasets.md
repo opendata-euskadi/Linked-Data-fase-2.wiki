@@ -10,13 +10,17 @@
 
 [LOD Euskadi](https://opendata.euskadi.eus/lod/-/linked-open-data/).
 
+# Estructura de Metadatos
+
+Seguir el modelo de Linked Data Fase 1: [https://github.com/opendata-euskadi/LOD-datasets/blob/master/calidad-aire-en-euskadi-2017/DCAT-LinkedData.ttl](Ejemplo).
+
 # SPARQL endpoints para enlazar
 
 [SPARQLES Availability](https://sparqles.ai.wu.ac.at/availability).
 
 # Ficha datasets
 
-Cada dataset tiene una ficha (`DATASET.md`) en la carpeta correspondiente, con una descripción y detalles técnicos:
+En este repositorio, cada dataset tiene una ficha (`DATASET.md`) en la carpeta correspondiente, con una descripción y detalles técnicos:
 
 * Ficha técnica:
   * Nombre: nombre del dataset
