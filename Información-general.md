@@ -12,7 +12,7 @@
 
 # Estructura de Metadatos
 
-Seguir el modelo de Linked Data Fase 1: [https://github.com/opendata-euskadi/LOD-datasets/blob/master/calidad-aire-en-euskadi-2017/DCAT-LinkedData.ttl](Ejemplo).
+Seguir el modelo de Linked Data Fase 1: [Ejemplo](https://github.com/opendata-euskadi/LOD-datasets/blob/master/calidad-aire-en-euskadi-2017/DCAT-LinkedData.ttl).
 
 # SPARQL endpoints para enlazar
 
