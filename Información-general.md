@@ -8,7 +8,12 @@
 
 # Politica de URIs
 
-[LOD Euskadi](https://opendata.euskadi.eus/lod/-/linked-open-data/).
+[LOD Euskadi](https://opendata.euskadi.eus/lod/-/linked-open-data/). 
+
+NOTA: Los enlaces de esa página no apuntan a los documentos SKOS con sectores, dominios etc. de la NTI. Los documentos se encuentran en:
+* [Sectores](https://github.com/opendata-euskadi/SKOS-taxonomies/blob/master/sectores-nti/skosnti.rdf).
+* [Dominios](https://github.com/opendata-euskadi/SKOS-taxonomies/tree/master/sectores-dominio).
+* [Temas y subtemas](https://github.com/opendata-euskadi/SKOS-taxonomies/tree/master/temas-subtemas). 
 
 # Estructura de Metadatos
 
