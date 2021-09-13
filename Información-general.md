@@ -28,9 +28,7 @@ En este repositorio, cada dataset tiene una ficha (`DATASET.md`) en la carpeta c
   * URI Named Graph links: URI del Named Graph que contiene los enlaces a datasets externos (Normalmente owl:sameAs).
   * URI Named Graph ontologias: URI del Named Graph que contiene las ontologias del dataset. Normalmente ni siquiera existirá, salvo por ejemplo necesidad de activar la inferencia.
   * Origen: URL del origen de los datos.
-  * DCAT/Metadatos:
-    * Para Datasets que vengan de Open Data Euskadi, señalar la URL del archivo DCAT y los triples que hay que cambiar para añadir la URI del Named Graph.
-    * Para Datasets que no vengan de Open Data Euskadi, crear un archivo TTL que señale a la URI del Named Graph.
+  * DCAT/Metadatos: todos los Datasets vienen de Open Data Euskadi (Si el Dataset no existe en Open Data Euskadi, se crea), asi que hay señalar la URL del archivo DCAT y los triples que hay que cambiar para añadir la URI del Named Graph.
   * Prototipo: un archivo TTL que contiene el modelado abstracto que luego la conversión parametriza.
   * Patrón de URIs: El patrón de URIs que se va seguir, basado en la [especificación Open Data Euskadi](https://opendata.euskadi.eus/lod/-/linked-open-data/).
     * [Sector](https://github.com/opendata-euskadi/SKOS-taxonomies/tree/master/sectores-nti), en inglés.
