@@ -40,6 +40,8 @@ En este repositorio, cada dataset tiene una ficha (`DATASET.md`) en la carpeta c
     * [Domain](https://github.com/opendata-euskadi/SKOS-taxonomies/tree/master/sectores-dominio), en inglés.
     * ClassName, en inglés.
     * Identifier: identificador en inglés (Normalmente viene del Dataset de origén).
+  * Enlaces a/desde otros datasets: relaciones con otros datasets del Triple Store. 
+  * Notas: cualquiera anotacion importante
 * Ontologías: ontologías usadas.
 * Consultas SPARQL: lista de consultas SPARQL comentadas.
 
